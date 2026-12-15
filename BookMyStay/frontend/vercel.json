@@ -1,0 +1,7 @@
+{
+  "routes": [
+    { "src": "/(api|admin|static)/(.*)", "dest": "https://bookmystay-api-966-lj5u.onrender.com/$1/$2" },
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
