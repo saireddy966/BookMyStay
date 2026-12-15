@@ -1,0 +1,239 @@
+{
+  "method": "Built-in OpenAI image generation",
+  "purpose": "Illustrative imagery of fictional BookMyStay demo properties",
+  "properties": [
+    {
+      "property": "Aravalli House, Udaipur",
+      "directory": "aravalli-house",
+      "images": [
+        "outlook.webp",
+        "room.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one coordinated two-photo booking gallery for the fictional Aravalli House, Udaipur. Subject: Lake View Room with a whitewashed window seat, blue and ivory block prints and a calm lake with low Aravalli hills visible through an arched window. Make a wide LANDSCAPE contact sheet split into exactly 2 equal columns and 1 row. Left: professional hotel listing photograph of the named room with full bed and architectural context. Right: a distinct angle of the named setting, veranda, outlook or property feature. Natural textures, authentic regional architecture and daylight. Straight seam exactly halfway, no borders, no gutters and no blended panels. Treat the two halves as independently cropped horizontal photographs. No people, signage, typography, watermark or logos."
+    },
+    {
+      "property": "Cardamom Ridge, Munnar",
+      "directory": "cardamom-ridge",
+      "images": [
+        "classic-double.webp",
+        "deluxe-king.webp",
+        "family-suite.webp",
+        "lounge.webp",
+        "property.webp",
+        "terrace-suite.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one six-view gallery atlas for the fictional Cardamom Ridge, Munnar. Visual identity: understated mountain resort, warm oak, olive textiles and cream plaster, cardamom greenery and distant mist-softened ridges. One ultra-wide landscape contact sheet with EXACTLY 3 columns and 2 rows, perfectly straight equal cells. Row 1 left to right: Classic Double Room (double bed, compact furnishings); Deluxe King Room (king bed, upgraded finishes and lounge chair); Family Suite (large and single beds or clear separate sleeping area). Row 2 left to right: Terrace Suite (bed and a generous furnished private terrace); property exterior or courtyard matching the named location; common lounge or detail of the property architecture with a distinct composition. Each cell is an independent hotel listing photograph with no borders or gutters, no overlap. All six are the same credible South Indian property with consistent materials and distinct views. Natural daylight, premium editorial photography, no people, labels, letters, logos, watermarks or signage."
+    },
+    {
+      "property": "Casa Maris, Goa",
+      "directory": "casa-maris",
+      "images": [
+        "outlook.webp",
+        "room.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: coordinated two-photo booking gallery for the fictional hotel Casa Maris in Goa — Ocean View Suite with a king bed, cane furniture and a private balcony facing the Arabian Sea, fresh whites, coastal teal, golden sunlight. Render one large WIDE LANDSCAPE contact sheet with exact 2 columns and 1 row. Left half: eye-level wide interior photograph clearly depicting the described named room. Right half: distinct photograph of the corresponding sea-facing balcony and property setting, consistent architecture. Equal panel widths, single perfectly straight seam at center, no gutters, borders, framing or panel crossover. Realistic boutique Indian hospitality editorial photography, natural textures and colors, composed for an individual panel's 3:2 crop. No people, text, signs, brands, or watermark."
+    },
+    {
+      "property": "Charminar Courtyard, Hyderabad",
+      "directory": "charminar-courtyard",
+      "images": [
+        "classic-double.webp",
+        "deluxe-king.webp",
+        "family-suite.webp",
+        "lounge.webp",
+        "property.webp",
+        "terrace-suite.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one six-view gallery atlas for the fictional Charminar Courtyard, Hyderabad. Visual identity: Deccan courtyard hotel, muted saffron, pointed arches, lime plaster, blue fabric, latticed wooden shutters and a sheltered urban courtyard. One ultra-wide landscape contact sheet with EXACTLY 3 columns and 2 rows, perfectly straight equal cells. Row 1 left to right: Classic Double Room (double bed, compact furnishings); Deluxe King Room (king bed, upgraded finishes and lounge chair); Family Suite (large and single beds or clear separate sleeping area). Row 2 left to right: Terrace Suite (bed and a generous furnished private terrace); property exterior or courtyard matching the named location; common lounge or detail of the property architecture with a distinct composition. Each cell is an independent hotel listing photograph with no borders or gutters, no overlap. All six are the same credible South Indian property with consistent materials and distinct views. Natural daylight, premium editorial photography, no people, labels, letters, logos, watermarks or signage."
+    },
+    {
+      "property": "Coral Sands, Puducherry",
+      "directory": "coral-sands",
+      "images": [
+        "classic-double.webp",
+        "deluxe-king.webp",
+        "family-suite.webp",
+        "lounge.webp",
+        "property.webp",
+        "terrace-suite.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one six-view gallery atlas for the fictional Coral Sands, Puducherry. Visual identity: coastal resort with coral plaster accents, ivory cotton, tropical landscaping and white shuttered French-Tamil architecture. One ultra-wide landscape contact sheet with EXACTLY 3 columns and 2 rows, perfectly straight equal cells. Row 1 left to right: Classic Double Room (double bed, compact furnishings); Deluxe King Room (king bed, upgraded finishes and lounge chair); Family Suite (large and single beds or clear separate sleeping area). Row 2 left to right: Terrace Suite (bed and a generous furnished private terrace); property exterior or courtyard matching the named location; common lounge or detail of the property architecture with a distinct composition. Each cell is an independent hotel listing photograph with no borders or gutters, no overlap. All six are the same credible South Indian property with consistent materials and distinct views. Natural daylight, premium editorial photography, no people, labels, letters, logos, watermarks or signage."
+    },
+    {
+      "property": "Coromandel Bay House, Visakhapatnam",
+      "directory": "coromandel-bay-house",
+      "images": [
+        "outlook.webp",
+        "room.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: a coordinated two-photo booking gallery for the fictional Coromandel Bay House, Visakhapatnam. Subject: Bay View Room with a private balcony overlooking the Bay of Bengal curved coast, natural wood, pale turquoise textiles and late morning coastal light. Make one wide LANDSCAPE contact sheet split into exactly 2 equal columns and 1 row. Left: polished room photograph with full bed and recognizable named setting. Right: a distinctly composed photo of the room outlook, architecture or property feature. Natural textures, authentic regional architecture and daylight. Straight seam exactly halfway, no dividers, no gutters and no blended panels. Treat the halves as two independently cropped photographs. No people, typography, watermarks or logos."
+    },
+    {
+      "property": "Deccan Terrace, Hyderabad",
+      "directory": "deccan-terrace",
+      "images": [
+        "outlook.webp",
+        "room.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: a coordinated two-photo booking gallery for the fictional Deccan Terrace, Hyderabad. Subject: Terrace Suite with restrained Deccan arches, walnut furnishings, a fine striped rug, sofa and evening city terrace in muted brick and cream. Make one wide LANDSCAPE contact sheet split into exactly 2 equal columns and 1 row. Left: polished room photograph with full bed and recognizable named setting. Right: a distinctly composed photo of the room outlook, architecture or property feature. Natural textures, authentic regional architecture and daylight. Straight seam exactly halfway, no dividers, no gutters and no blended panels. Treat the halves as two independently cropped photographs. No people, typography, watermarks or logos."
+    },
+    {
+      "property": "The Fern House, Bengaluru",
+      "directory": "fern-house",
+      "images": [
+        "outlook.webp",
+        "room.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: a coordinated two-photo booking gallery for the fictional The Fern House, Bengaluru. Subject: Garden Studio with large French windows onto a fern garden, a natural oak work desk, crisp linens and a green upholstered reading chair. Make one wide LANDSCAPE contact sheet split into exactly 2 equal columns and 1 row. Left: polished room photograph with full bed and recognizable named setting. Right: a distinctly composed photo of the room outlook, architecture or property feature. Natural textures, authentic regional architecture and daylight. Straight seam exactly halfway, no dividers, no gutters and no blended panels. Treat the halves as two independently cropped photographs. No people, typography, watermarks or logos."
+    },
+    {
+      "property": "Hillmist Retreat, Munnar",
+      "directory": "hillmist-retreat",
+      "images": [
+        "outlook.webp",
+        "room.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one coordinated two-photo booking gallery for the fictional Hillmist Retreat, Munnar. Subject: Tea Valley Cabin with a timber interior, sage blankets, wide windows and a covered deck overlooking neatly terraced tea estates in morning mist. Make a wide LANDSCAPE contact sheet split into exactly 2 equal columns and 1 row. Left: professional hotel listing photograph of the named room with full bed and architectural context. Right: a distinct angle of the named setting, veranda, outlook or property feature. Natural textures, authentic regional architecture and daylight. Straight seam exactly halfway, no borders, no gutters and no blended panels. Treat the two halves as independently cropped horizontal photographs. No people, signage, typography, watermark or logos."
+    },
+    {
+      "property": "Jasmine Court, Mysuru",
+      "directory": "jasmine-court",
+      "images": [
+        "outlook.webp",
+        "room.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: a coordinated two-photo booking gallery for the fictional Jasmine Court, Mysuru. Subject: Veranda King Room with a rosewood bed, mustard accents, flower garden and a sheltered veranda with jasmine vines. Make one wide LANDSCAPE contact sheet split into exactly 2 equal columns and 1 row. Left: polished room photograph with full bed and recognizable named setting. Right: a distinctly composed photo of the room outlook, architecture or property feature. Natural textures, authentic regional architecture and daylight. Straight seam exactly halfway, no dividers, no gutters and no blended panels. Treat the halves as two independently cropped photographs. No people, typography, watermarks or logos."
+    },
+    {
+      "property": "Malabar Courtyard, Kochi",
+      "directory": "malabar-courtyard",
+      "images": [
+        "classic-double.webp",
+        "deluxe-king.webp",
+        "family-suite.webp",
+        "lounge.webp",
+        "property.webp",
+        "terrace-suite.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one six-view gallery atlas for the fictional Malabar Courtyard, Kochi. Visual identity: heritage guesthouse, honey-colored cane, deep teal trim, oxide floors, a classic inner veranda and small tiled Malabar courtyard. One ultra-wide landscape contact sheet with EXACTLY 3 columns and 2 rows, perfectly straight equal cells. Row 1 left to right: Classic Double Room (double bed, compact furnishings); Deluxe King Room (king bed, upgraded finishes and lounge chair); Family Suite (large and single beds or clear separate sleeping area). Row 2 left to right: Terrace Suite (bed and a generous furnished private terrace); property exterior or courtyard matching the named location; common lounge or detail of the property architecture with a distinct composition. Each cell is an independent hotel listing photograph with no borders or gutters, no overlap. All six are the same credible South Indian property with consistent materials and distinct views. Natural daylight, premium editorial photography, no people, labels, letters, logos, watermarks or signage."
+    },
+    {
+      "property": "Marina Grove, Mylapore, Chennai",
+      "directory": "marina-grove",
+      "images": [
+        "outlook.webp",
+        "room.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: a coordinated two-photo booking gallery for the fictional Marina Grove, Mylapore, Chennai. Subject: Courtyard Studio with a wood writing desk, fine indigo weave, Athangudi-inspired cement tile and an intimate shady courtyard with greenery. Make one wide LANDSCAPE contact sheet split into exactly 2 equal columns and 1 row. Left: polished room photograph with full bed and recognizable named setting. Right: a distinctly composed photo of the room outlook, architecture or property feature. Natural textures, authentic regional architecture and daylight. Straight seam exactly halfway, no dividers, no gutters and no blended panels. Treat the halves as two independently cropped photographs. No people, typography, watermarks or logos."
+    },
+    {
+      "property": "Mylapore House, Chennai",
+      "directory": "mylapore-house",
+      "images": [
+        "classic-double.webp",
+        "deluxe-king.webp",
+        "family-suite.webp",
+        "lounge.webp",
+        "property.webp",
+        "terrace-suite.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one six-view gallery atlas for the fictional Mylapore House, Chennai. Visual identity: quiet city hotel with a Tamil courtyard, compact carved timber furniture, subtle ochre linen and intricate cement tiles. One ultra-wide landscape contact sheet with EXACTLY 3 columns and 2 rows, perfectly straight equal cells. Row 1 left to right: Classic Double Room (double bed, compact furnishings); Deluxe King Room (king bed, upgraded finishes and lounge chair); Family Suite (large and single beds or clear separate sleeping area). Row 2 left to right: Terrace Suite (bed and a generous furnished private terrace); property exterior or courtyard matching the named location; common lounge or detail of the property architecture with a distinct composition. Each cell is an independent hotel listing photograph with no borders or gutters, no overlap. All six are the same credible South Indian property with consistent materials and distinct views. Natural daylight, premium editorial photography, no people, labels, letters, logos, watermarks or signage."
+    },
+    {
+      "property": "Nilgiri Pines, Ooty",
+      "directory": "nilgiri-pines",
+      "images": [
+        "classic-double.webp",
+        "deluxe-king.webp",
+        "family-suite.webp",
+        "lounge.webp",
+        "property.webp",
+        "terrace-suite.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one six-view gallery atlas for the fictional Nilgiri Pines, Ooty. Visual identity: cool hill station resort with pine slopes, muted heather, hand-loomed wool, white walls, woodwork and a planted stone terrace. One ultra-wide landscape contact sheet with EXACTLY 3 columns and 2 rows, perfectly straight equal cells. Row 1 left to right: Classic Double Room (double bed, compact furnishings); Deluxe King Room (king bed, upgraded finishes and lounge chair); Family Suite (large and single beds or clear separate sleeping area). Row 2 left to right: Terrace Suite (bed and a generous furnished private terrace); property exterior or courtyard matching the named location; common lounge or detail of the property architecture with a distinct composition. Each cell is an independent hotel listing photograph with no borders or gutters, no overlap. All six are the same credible South Indian property with consistent materials and distinct views. Natural daylight, premium editorial photography, no people, labels, letters, logos, watermarks or signage."
+    },
+    {
+      "property": "Palace Lane Inn, Mysuru",
+      "directory": "palace-lane-inn",
+      "images": [
+        "classic-double.webp",
+        "deluxe-king.webp",
+        "family-suite.webp",
+        "lounge.webp",
+        "property.webp",
+        "terrace-suite.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one six-view gallery atlas for the fictional Palace Lane Inn, Mysuru. Visual identity: warm urban guesthouse with deep indigo and saffron accents, rosewood details and lightly ornate plaster evocative of Mysuru craftsmanship. One ultra-wide landscape contact sheet with EXACTLY 3 columns and 2 rows, perfectly straight equal cells. Row 1 left to right: Classic Double Room (double bed, compact furnishings); Deluxe King Room (king bed, upgraded finishes and lounge chair); Family Suite (large and single beds or clear separate sleeping area). Row 2 left to right: Terrace Suite (bed and a generous furnished private terrace); property exterior or courtyard matching the named location; common lounge or detail of the property architecture with a distinct composition. Each cell is an independent hotel listing photograph with no borders or gutters, no overlap. All six are the same credible South Indian property with consistent materials and distinct views. Natural daylight, premium editorial photography, no people, labels, letters, logos, watermarks or signage."
+    },
+    {
+      "property": "Pepper Grove Lodge, Wayanad",
+      "directory": "pepper-grove-lodge",
+      "images": [
+        "classic-double.webp",
+        "deluxe-king.webp",
+        "family-suite.webp",
+        "lounge.webp",
+        "property.webp",
+        "terrace-suite.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one six-view gallery atlas for the fictional Pepper Grove Lodge, Wayanad. Visual identity: woodland lodge in a pepper estate, earthy terracotta, forest-green throws, exposed coffered timber and shaded forest walk. One ultra-wide landscape contact sheet with EXACTLY 3 columns and 2 rows, perfectly straight equal cells. Row 1 left to right: Classic Double Room (double bed, compact furnishings); Deluxe King Room (king bed, upgraded finishes and lounge chair); Family Suite (large and single beds or clear separate sleeping area). Row 2 left to right: Terrace Suite (bed and a generous furnished private terrace); property exterior or courtyard matching the named location; common lounge or detail of the property architecture with a distinct composition. Each cell is an independent hotel listing photograph with no borders or gutters, no overlap. All six are the same credible South Indian property with consistent materials and distinct views. Natural daylight, premium editorial photography, no people, labels, letters, logos, watermarks or signage."
+    },
+    {
+      "property": "Pepper Lane House, Fort Kochi",
+      "directory": "pepper-lane-house",
+      "images": [
+        "outlook.webp",
+        "room.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one coordinated two-photo booking gallery for the fictional Pepper Lane House, Fort Kochi. Subject: Heritage Balcony Room with paneled teak doors, a four-poster and cane furniture, spice-colored textiles and a shaded colonial Kerala courtyard. Make a wide LANDSCAPE contact sheet split into exactly 2 equal columns and 1 row. Left: professional hotel listing photograph of the named room with full bed and architectural context. Right: a distinct angle of the named setting, veranda, outlook or property feature. Natural textures, authentic regional architecture and daylight. Straight seam exactly halfway, no borders, no gutters and no blended panels. Treat the two halves as independently cropped horizontal photographs. No people, signage, typography, watermark or logos."
+    },
+    {
+      "property": "The Pink Courtyard, Jaipur",
+      "directory": "pink-courtyard",
+      "images": [
+        "outlook.webp",
+        "room.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one coordinated two-photo booking gallery for the fictional The Pink Courtyard, Jaipur. Subject: Courtyard King Room with pale rose limewashed walls, carved screens, a brass-inlaid king bed, and shaded courtyard with terracotta geometric tile. Make a wide LANDSCAPE contact sheet split into exactly 2 equal columns and 1 row. Left: professional hotel listing photograph of the named room with full bed and architectural context. Right: a distinct angle of the named setting, veranda, outlook or property feature. Natural textures, authentic regional architecture and daylight. Straight seam exactly halfway, no borders, no gutters and no blended panels. Treat the two halves as independently cropped horizontal photographs. No people, signage, typography, watermark or logos."
+    },
+    {
+      "property": "Rushikonda View, Visakhapatnam",
+      "directory": "rushikonda-view",
+      "images": [
+        "classic-double.webp",
+        "deluxe-king.webp",
+        "family-suite.webp",
+        "lounge.webp",
+        "property.webp",
+        "terrace-suite.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one six-view gallery atlas for the fictional Rushikonda View, Visakhapatnam. Visual identity: airy seaside resort above Rushikonda Beach, teal fabric, limewashed walls, oak furniture, seaside promenade and headland ocean views. One ultra-wide landscape contact sheet with EXACTLY 3 columns and 2 rows, perfectly straight equal cells. Row 1 left to right: Classic Double Room (double bed, compact furnishings); Deluxe King Room (king bed, upgraded finishes and lounge chair); Family Suite (large and single beds or clear separate sleeping area). Row 2 left to right: Terrace Suite (bed and a generous furnished private terrace); property exterior or courtyard matching the named location; common lounge or detail of the property architecture with a distinct composition. Each cell is an independent hotel listing photograph with no borders or gutters, no overlap. All six are the same credible South Indian property with consistent materials and distinct views. Natural daylight, premium editorial photography, no people, labels, letters, logos, watermarks or signage."
+    },
+    {
+      "property": "Sandalwood Residency, Bengaluru",
+      "directory": "sandalwood-residency",
+      "images": [
+        "classic-double.webp",
+        "deluxe-king.webp",
+        "family-suite.webp",
+        "lounge.webp",
+        "property.webp",
+        "terrace-suite.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one six-view gallery atlas for the fictional Sandalwood Residency, Bengaluru. Visual identity: modern garden city hotel with blonde wood, olive-gray textiles, tall windows, neatly planted terraces and understated modern furniture. One ultra-wide landscape contact sheet with EXACTLY 3 columns and 2 rows, perfectly straight equal cells. Row 1 left to right: Classic Double Room (double bed, compact furnishings); Deluxe King Room (king bed, upgraded finishes and lounge chair); Family Suite (large and single beds or clear separate sleeping area). Row 2 left to right: Terrace Suite (bed and a generous furnished private terrace); property exterior or courtyard matching the named location; common lounge or detail of the property architecture with a distinct composition. Each cell is an independent hotel listing photograph with no borders or gutters, no overlap. All six are the same credible South Indian property with consistent materials and distinct views. Natural daylight, premium editorial photography, no people, labels, letters, logos, watermarks or signage."
+    },
+    {
+      "property": "Vembanad Gardens, Alappuzha",
+      "directory": "vembanad-gardens",
+      "images": [
+        "classic-double.webp",
+        "deluxe-king.webp",
+        "family-suite.webp",
+        "lounge.webp",
+        "property.webp",
+        "terrace-suite.webp"
+      ],
+      "prompt": "Use case: photorealistic-natural. Asset: one six-view gallery atlas for the fictional Vembanad Gardens, Alappuzha. Visual identity: Kerala backwater resort, traditional sloped terracotta roof, dark teak window frames, cream linen and palm-lined lake gardens. One ultra-wide landscape contact sheet with EXACTLY 3 columns and 2 rows, perfectly straight equal cells. Row 1 left to right: Classic Double Room (double bed, compact furnishings); Deluxe King Room (king bed, upgraded finishes and lounge chair); Family Suite (large and single beds or clear separate sleeping area). Row 2 left to right: Terrace Suite (bed and a generous furnished private terrace); property exterior or courtyard matching the named location; common lounge or detail of the property architecture with a distinct composition. Each cell is an independent hotel listing photograph with no borders or gutters, no overlap. All six are the same credible South Indian property with consistent materials and distinct views. Natural daylight, premium editorial photography, no people, labels, letters, logos, watermarks or signage."
+    }
+  ]
+}

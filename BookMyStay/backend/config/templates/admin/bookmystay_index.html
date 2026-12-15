@@ -1,0 +1,14 @@
+{% extends "admin/index.html" %}
+{% block content %}
+  {% if platform_stats %}
+    <div class="module">
+      <table>
+        <caption>Platform overview</caption>
+        {% for label, value in platform_stats %}
+          <tr><th scope="row">{{ label }}</th><td>{{ value }}</td></tr>
+        {% endfor %}
+      </table>
+    </div>
+  {% endif %}
+  {{ block.super }}
+{% endblock %}
