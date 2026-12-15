@@ -1,0 +1,48 @@
+databases:
+  - name: bookmystay-db
+    plan: free
+    region: singapore
+    ipAllowList: []
+
+services:
+  - type: web
+    name: bookmystay-api-966
+    runtime: python
+    plan: free
+    region: singapore
+    branch: main
+    rootDir: BookMyStay/backend
+    buildCommand: pip install -r requirements-production.txt && python manage.py collectstatic --noinput
+    startCommand: export DJANGO_ALLOWED_HOSTS="$RENDER_EXTERNAL_HOSTNAME,bookmystay-roan.vercel.app" && python manage.py migrate --noinput && gunicorn config.wsgi:application --bind 0.0.0.0:$PORT
+    healthCheckPath: /api/rooms/
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.17"
+      - key: DJANGO_DEBUG
+        value: "0"
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: FRONTEND_URL
+        value: https://bookmystay-roan.vercel.app
+      - key: CORS_ALLOWED_ORIGINS
+        value: https://bookmystay-roan.vercel.app
+      - key: POSTGRES_DB
+        fromDatabase:
+          name: bookmystay-db
+          property: database
+      - key: POSTGRES_USER
+        fromDatabase:
+          name: bookmystay-db
+          property: user
+      - key: POSTGRES_PASSWORD
+        fromDatabase:
+          name: bookmystay-db
+          property: password
+      - key: POSTGRES_HOST
+        fromDatabase:
+          name: bookmystay-db
+          property: host
+      - key: POSTGRES_PORT
+        fromDatabase:
+          name: bookmystay-db
+          property: port
