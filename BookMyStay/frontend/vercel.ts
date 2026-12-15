@@ -9,6 +9,6 @@ export const config = {
       source: '/' + path + '/:rest*',
       destination: backend.origin + '/' + path + '/:rest*',
     })),
-    { source: '/(.*)', destination: '/index.html' },
+    { source: '/((?!api/|admin/|static/).*)', destination: '/index.html' },
   ],
 }
