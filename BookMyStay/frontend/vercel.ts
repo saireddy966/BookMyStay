@@ -5,10 +5,9 @@ if (backend.protocol !== 'https:' || backend.href !== backend.origin + '/') {
 
 export const config = {
   rewrites: [
-    ...['api', 'admin', 'static'].map(path => ({
-      source: '/' + path + '/:rest*',
-      destination: backend.origin + '/' + path + '/:rest*',
-    })),
+    { source: '/api/:path*', destination: backend.origin + '/api/:path*' },
+    { source: '/admin/:path*', destination: backend.origin + '/admin/:path*' },
+    { source: '/static/:path*', destination: backend.origin + '/static/:path*' },
     { source: '/((?!api/|admin/|static/).*)', destination: '/index.html' },
   ],
 }
