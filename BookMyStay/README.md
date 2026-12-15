@@ -124,3 +124,24 @@ Use Codex to help trace code, explain errors, or suggest a test. Run each stage 
 - Frontend from `frontend/`: `npm.cmd run build`.
 - SQLite is the default. For PostgreSQL, install `psycopg[binary]` and set `POSTGRES_DB`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `POSTGRES_HOST`, and `POSTGRES_PORT`. Apply migrations against the chosen database.
 - For deployment set `DJANGO_DEBUG=0`, provide a persistent `DJANGO_SECRET_KEY`, configure `DJANGO_ALLOWED_HOSTS` and `CORS_ALLOWED_ORIGINS`, and serve the frontend and API on the same origin or configure `VITE_API_BASE_URL` for a same-site API. Serve static files and media through the deployment's web server, and route frontend paths to `index.html`.
+
+### Deploy the backend and frontend separately
+
+The GitHub repository contains both apps. Use the root directory shown for each service when importing the repository.
+
+| Setting | Render backend | Vercel frontend |
+| --- | --- | --- |
+| Root directory | `BookMyStay/backend` | `BookMyStay/frontend` |
+| Runtime | Python 3.13 | Node.js 22 |
+| Build command | `pip install -r requirements-production.txt && python manage.py collectstatic --noinput` | `npm run build` |
+| Start command | `python manage.py migrate --noinput && gunicorn config.wsgi:application --bind 0.0.0.0:$PORT` | Vite static deployment |
+| Output directory | Managed by Django | `dist` |
+
+1. Create a Render PostgreSQL database. Create a Render Python **Web Service** and connect this repository. Set `PYTHON_VERSION=3.13.17`, `DJANGO_DEBUG=0`, and generate a unique `DJANGO_SECRET_KEY` in the Render dashboard. Set `DJANGO_ALLOWED_HOSTS` to the Render backend hostname without the scheme. Use the database's internal connection details for `POSTGRES_DB`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `POSTGRES_HOST`, and `POSTGRES_PORT`. Verify that your Render URL returns JSON at `/api/rooms/`.
+2. Import the same repository into Vercel and choose the Vite framework. Set `BOOKMYSTAY_BACKEND_URL` to the Render HTTPS origin, without `/api`. Leave `VITE_API_BASE_URL` unset. The Vercel rewrites forward API calls under the frontend origin, so the app's sign-in cookies work without third-party cookies. They also support direct navigation to React routes like `/rooms`.
+3. On Render, set `FRONTEND_URL` and `CORS_ALLOWED_ORIGINS` to the Vercel HTTPS origin and redeploy. Configure SMTP separately to enable password-reset emails.
+4. For room photo uploads, configure an S3 bucket and set `AWS_STORAGE_BUCKET_NAME`, `AWS_S3_REGION_NAME`, `AWS_ACCESS_KEY_ID`, and `AWS_SECRET_ACCESS_KEY` on Render. The bucket can remain private. Django generates signed photo URLs. Render's default filesystem is ephemeral, so uploaded photos need persistent storage.
+5. The PostgreSQL database starts empty. Create a host using the normal registration page and add a stay. To enable the cross-property booking inbox, set `MAIN_HOST_USERNAME` on Render to the exact username of an existing host. Create an admin with `python manage.py createsuperuser` from a shell that has the hosted database settings. Local demo accounts and the SQLite database are separate from this deployment.
+6. Open the Vercel URL, sign in, reload the page to check the session, and open `/rooms` directly to check deep links. Verify photos after configuring storage, and test checkout and host confirmation with separate accounts.
+
+Render and Vercel setup instructions are available in the [Django deployment guide](https://render.com/docs/deploy-django) and the [Vite deployment guide](https://vercel.com/docs/frameworks/frontend/vite).

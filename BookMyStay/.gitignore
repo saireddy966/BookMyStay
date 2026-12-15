@@ -9,3 +9,4 @@ backend/media/*
 node_modules/
 dist/
 .local-*
+backend/staticfiles/
